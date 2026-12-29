@@ -1,18 +1,10 @@
 # plarento.com
-### English - German version below ###
-This is the temporary website for plareto.
 
-The software solution is currently still under development.
-As soon as there is any news, it will be published on the website.
+Vorübergehende Startseite von Plarento, veröffentlicht über GitHub Pages. Reines HTML und CSS, kein Build, keine Cookies, keine fremden Dienste.
 
-To stay up-to-date, please subscribe to our newsletter.
+- `index.html`: Startseite
+- `404.html`: Seite für unbekannte Adressen
+- `datenschutz.html`: Hinweise zum Datenschutz
+- `assets/`: Logo, Favicons, Schriften (Nunito, Nunito Sans, SIL Open Font License) und Stylesheet
 
-
-
-### German (Deutsch) ###
-Dies ist die vorübergehende Internetseite von plarento.
-
-Die Softwarelösung befindet sich derzeit noch in Entwicklung.
-Sobald es Neuigkeiten gibt, werden diese auf der Internetseite veröffentlicht.
-
-Um keine Neuigkeiten zu verpassen, kannst Du dich gerne in unseren Newsletter eintragen.
+Farben, Logo und Schriften folgen dem Plarento Brand Kit 1.0.
